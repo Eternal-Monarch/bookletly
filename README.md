@@ -30,4 +30,8 @@ Landscape · double-sided · flip on short edge · 100% scale. Fold the stack in
 ## Notes on local accounts
 Accounts, photos and history live in this browser's IndexedDB on this device only. There is no server, so
 they do not sync between devices, and clearing site data removes them. Passwords are salted and hashed
-(PBKDF2) before being stored.
+(PBKDF2) before being stored.   
+
+
+
+
