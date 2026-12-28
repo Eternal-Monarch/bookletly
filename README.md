@@ -2,6 +2,10 @@
 
 Turn any PDF into a print-ready booklet. Runs entirely in the browser: nothing is uploaded.
 
+## LINK
+
+https://eternal-monarch.github.io/bookletly/
+
 ## Files
 - `index.html` — page structure
 - `style.css` — design, themes, light/dark, animation
